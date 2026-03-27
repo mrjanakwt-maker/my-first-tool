@@ -1,0 +1,33 @@
+"use client";
+import Link from "next/link";
+
+export default function PrivacyPolicy() {
+  return (
+    <div className="min-h-screen bg-[#0a0a0f] text-white p-8">
+      <nav className="max-w-3xl mx-auto mb-16">
+        <Link href="/" className="text-indigo-400 text-sm hover:underline">&larr; Back to SummarizeAI</Link>
+      </nav>
+      <div className="max-w-3xl mx-auto">
+        <h1 className="text-4xl font-bold mb-2">Privacy Policy</h1>
+        <p className="text-zinc-500 text-sm mb-12">Effective date: March 27, 2026 | Last updated: March 27, 2026</p>
+        <div className="space-y-8 text-zinc-300 leading-relaxed text-[15px]">
+          <div><h2 className="text-lg font-semibold text-white mb-3">1. Who we are</h2><p>SummarizeAI is operated by [Your LLC Name] LLC, a Wyoming limited liability company. This Privacy Policy describes how we collect, use, disclose, and protect your personal information when you use our website and AI-powered text summarization service (the &quot;Service&quot;). By using the Service, you consent to the practices described herein.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">2. Information we collect</h2><p className="mb-2"><span className="text-white font-medium">a) Information you provide:</span> Email address when creating an account or subscribing. Payment information (processed directly by Stripe, Inc. — we never receive or store your full credit card number).</p><p className="mb-2"><span className="text-white font-medium">b) Automatically collected:</span> IP address, browser type, device information, pages visited, features used, and daily usage counts stored locally on your device via browser localStorage.</p><p className="mb-2"><span className="text-white font-medium">c) Text content:</span> Text submitted for summarization is transmitted to Anthropic, PBC solely to generate your summary. We do not store, log, cache, or retain any submitted text. It is processed in real-time and immediately diarded.</p><p><span className="text-white font-medium">d) What we do NOT collect:</span> Name (unless voluntarily provided), phone number, social security number, government ID, precise geolocation, or biometric data.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">3. How we use your information</h2><p>To provide and maintain the Service, process payments, send transactional communications, analyze usage to improve the Service, detect and prevent fraud, and comply with legal obligations. We do NOT sell, rent, or share your information with third parties for marketing purposes.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">4. Legal basis for processing (EEA/UK users)</h2><p>We process personal data on the following bases: performance of a contract, legitimate interests (improving and securing the Service), consent (which you may withdraw at any time), and legal obligation.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">5. Information sharing</h2><p className="mb-2">We do not sell your personal information. We share data only with: <span className="text-white font-medium">Stripe, Inc.</span> (payment processing), <span className="text-white font-medium">Anthropic, PBC</span> (AI text processing via API — text is not stored for model training), and <span className="text-white font-medium">Vercel, Inc.</span> (website hosting). We may also disclose information if required by law or to protect our rights.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">6. Data security</h2><p>We implement commercially reasonable measures including TLS/SSL encryption in transit, PCI DSS-compliant payment processing, and access controls. No method of transmission is 100% secure and we cannot guarantee absolute security.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">7. Cookies and local storage</h2><p>We use browser localStorage (not cookies) to store daily usage counts on yo device only. This data never leaves your device. We do not use advertising, tracking, or third-party analytics cookies.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">8. Data retention</h2><p>Account information is retained while your account is active. Payment records are retained as required by law (typically 7 years). Upon deletion request, personal data is removed within 30 days except where legally required. Submitted text is never stored.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">9. Your rights</h2><p>Depending on location, you may have rights to: access, rectify, erase, restrict processing, port your data, object to processing, and withdraw consent. To exercise these rights, email support@summarizeai.com. We respond within 30 days and will not discriminate against you for exercising your rights.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">10. International data transfers</h2><p>Our Service is hosted in the United States. By using the Service from outside the US, you consent to transfer and processing in the US. We ensure appropriate safeguards for international transfers.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">11. California residents (CCPA)</h2><p>California residents have additional rights: the right to know what data we collect, the right to delete, the right to opt-out of sale (we do not sell data), and the right to non-discrimination. Contact support@summarizeai.com to exercise these rights.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">12. Children</h2><p>The Service is not directed to individuals under 13 (or 16 in the EEA). We do not knowingly collect data from children. If we learn we have, we will promptly delete it.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">13. Changes to this policy</h2><p>We may update this policy periodically. Material changes will be posted here with a new date and, where required, communicated by email. Continued use constitutes acceptance.</p></div>
+          <div><h2 className="text-lg font-semibold text-white mb-3">14. Contact us</h2><p>Email: support@summarizeai.com</p><p>[Your LLC Name] LLC, Wyoming, United States</p></div>
+        </div>
+      </div>
+      <footer className="border-t border-white/5 py-8 px-6 mt-16"><div className="max-w-3xl mx-auto text-center"><Link href="/" className="text-sm text-zinc-500 hover:text-indigo-400 transition-colors">&larr; Back to SummarizeAI</Link></div></footer>
+    </div>
+  );
+}
